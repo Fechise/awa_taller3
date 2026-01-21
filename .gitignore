@@ -1,0 +1,40 @@
+# .NET build outputs
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# VS Code settings
+.vscode/
+
+# Rider settings
+.idea/
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# NuGet packages
+*.nupkg
+
+# Visual Studio Code workspace
+*.code-workspace
+
+# Database files
+*.mdf
+*.ldf
+
+# Others
+*.vspscc
+*.vssscc
+_ReSharper*/
+
+# Environment files
+.env
